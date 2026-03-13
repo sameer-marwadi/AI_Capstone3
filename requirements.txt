@@ -1,0 +1,10 @@
+torch>=2.1
+transformers>=4.40
+datasets>=2.19
+evaluate>=0.4
+rouge_score>=0.1.2
+accelerate>=0.30
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.66
+streamlit>=1.32
