@@ -1,4 +1,4 @@
-I_Capstone_2
+Capstone_3
 This folder contains a full, portfolio-ready AI project used for BERT Based Text Summariation 
 Contents
 Option 1)summarization_poc.py, streamlit_app.py - the actual code
